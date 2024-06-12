@@ -52,6 +52,3 @@ git push origin HEAD:refs/for/release
 
 ```shell
 git branch -D temp
-```
-
-By following these steps, you can effectively merge the dev branch of pfd into the release branch, overwriting the current branch to match the state of the dev branch.
