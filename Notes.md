@@ -12,4 +12,4 @@ LOFTID
  - [Tracking and recovery pdf](https://ntrs.nasa.gov/citations/20240000120)
  - [Dr Neil Cheatwood (PI)](https://scholar.google.com/scholar?as_ylo=2023&q=Dr.+Neil+Cheatwood&hl=en&as_sdt=0,5)
 
-
+consider nist strong lines table for absorption.
