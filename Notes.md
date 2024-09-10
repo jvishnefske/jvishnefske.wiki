@@ -5,7 +5,7 @@ Welcome to the jvishnefske wiki!
 Thanks to Dr Ernesto for his research on near earth mining trajectories. https://bv.fapesp.br/pt/pesquisador/2434/ernesto-vieira-neto/
 
 LOFTID
-##
+==
 
 6 meter inflatable heat shield orbital tested 2022
 
